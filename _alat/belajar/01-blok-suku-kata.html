@@ -1,0 +1,79 @@
+slug: blok-suku-kata
+nama: Vokal dan blok suku kata
+label: ma
+nama_panjang: Vokal, konsonan dasar, dan blok suku kata Hangeul Cia-Cia
+judul: Hangeul Cia-Cia untuk Pemula: Vokal, Konsonan Dasar, dan Blok Suku Kata
+deskripsi: Pelajaran 1 belajar Hangeul Cia-Cia: lima vokal ㅏ ㅣ ㅜ ㅔ ㅗ, konsonan dasar, huruf ㅇ yang tidak berbunyi, cara menyusun blok suku kata, contoh kata, dan latihan interaktif. Gratis.
+ajarkan: Vokal, konsonan dasar, dan blok suku kata Hangeul Cia-Cia
+ringkas: Lima vokal, sembilan konsonan dasar, dan cara menyusunnya menjadi blok suku kata.
+h1: Vokal dan blok suku kata
+lead: Hangeul ditulis per <b>blok</b>: satu blok untuk satu suku kata. Pelajaran ini mengenalkan huruf yang dibaca sama seperti huruf Latinnya.
+=== isi
+  <section>
+    <h2>Lima vokal</h2>
+    <p>Vokal ditulis dengan garis panjang dan garis pendek. Vokal tegak (ㅏ ㅣ ㅔ) ditulis di kanan huruf awal, vokal mendatar (ㅜ ㅗ) di bawahnya.</p>
+    <div class="ngalagena lima">
+      <div class="ng"><span class="aks" lang="cia-Hang">ㅏ</span><b>a</b></div>
+      <div class="ng"><span class="aks" lang="cia-Hang">ㅣ</span><b>i</b></div>
+      <div class="ng"><span class="aks" lang="cia-Hang">ㅜ</span><b>u</b></div>
+      <div class="ng"><span class="aks" lang="cia-Hang">ㅔ</span><b>e</b></div>
+      <div class="ng"><span class="aks" lang="cia-Hang">ㅗ</span><b>o</b></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Konsonan dasar</h2>
+    <p>Sembilan konsonan ini dibaca seperti huruf Latinnya. Huruf ㅇ di awal blok tidak berbunyi: ia dipakai bila suku kata diawali vokal.</p>
+    <div class="ngalagena lima">
+      <div class="ng"><span class="aks" lang="cia-Hang">ㅂ</span><b>b</b></div>
+      <div class="ng"><span class="aks" lang="cia-Hang">ㄷ</span><b>d</b></div>
+      <div class="ng"><span class="aks" lang="cia-Hang">ㄱ</span><b>g</b></div>
+      <div class="ng"><span class="aks" lang="cia-Hang">ㅈ</span><b>j</b></div>
+      <div class="ng"><span class="aks" lang="cia-Hang">ㅁ</span><b>m</b></div>
+      <div class="ng"><span class="aks" lang="cia-Hang">ㄴ</span><b>n</b></div>
+      <div class="ng"><span class="aks" lang="cia-Hang">ㅅ</span><b>s</b></div>
+      <div class="ng"><span class="aks" lang="cia-Hang">ㅎ</span><b>h</b></div>
+      <div class="ng"><span class="aks" lang="cia-Hang">ㄹ</span><b>r</b></div>
+      <div class="ng"><span class="aks" lang="cia-Hang">ㅇ</span><b>kosong</b><small>di depan vokal</small></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Menyusun blok suku kata</h2>
+    <p>Huruf awal dan vokal disusun menjadi satu blok:</p>
+    <table class="banding">
+      <thead><tr><th>Huruf</th><th>Blok</th><th>Dibaca</th></tr></thead>
+      <tbody>
+        <tr><td>ㅁ + ㅏ</td><td class="aks">마</td><td><i>ma</i>, vokal di kanan</td></tr>
+        <tr><td>ㄴ + ㅗ</td><td class="aks">노</td><td><i>no</i>, vokal di bawah</td></tr>
+        <tr><td>ㅇ + ㅣ</td><td class="aks">이</td><td><i>i</i>, ㅇ tidak berbunyi</td></tr>
+      </tbody>
+    </table>
+    <div class="kata-baris">
+      <span class="kata" data-w="nama"><i>nama</i></span>
+      <span class="kata" data-w="sama"><i>sama</i></span>
+      <span class="kata" data-w="bara"><i>bara</i></span>
+      <span class="kata" data-w="dise"><i>dise</i></span>
+      <span class="kata" data-w="sora"><i>sora</i></span>
+      <span class="kata" data-w="hari"><i>hari</i></span>
+    </div>
+  </section>
+
+  <section id="latihan-baca">
+    <h2>Latihan</h2>
+    <div class="latihan" id="kenal"><div class="latihan-kepala"><h3>1 · Huruf apa ini?</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="cari"><div class="latihan-kepala"><h3>2 · Temukan hurufnya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="baca"><div class="latihan-kepala"><h3>3 · Baca katanya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+  </section>
+
+  <section>
+    <div class="coba">
+      <p><b>Coba sendiri.</b> Tulis <i>nama</i> di alat dan lihat bloknya diurai menjadi huruf.</p>
+      <a class="tombol" href="../../?teks=nama#alat">Coba di alat →</a>
+    </div>
+  </section>
+=== skrip
+  const H = [["a", "ㅏ"], ["i", "ㅣ"], ["u", "ㅜ"], ["e", "ㅔ"], ["o", "ㅗ"], ["b", "ㅂ"], ["d", "ㄷ"], ["g", "ㄱ"], ["j", "ㅈ"], ["m", "ㅁ"], ["n", "ㄴ"], ["s", "ㅅ"], ["h", "ㅎ"], ["r", "ㄹ"]];
+  kit.huruf(document.getElementById('kenal'), H, { ket: 'Huruf ini dibaca…' });
+  kit.huruf(document.getElementById('cari'), H, { mode: 'cari' });
+  kit.kata(document.getElementById('baca'), ["nama", "sama", "bara", "dise", "sora", "hari", "giri", "ana", "ama", "ina", "mia", "Baubau", ["rua", "dua"]], { ubah: kit.ubahPola(/[bdgjmnshr]/, ['b', 'd', 'g', 'j', 'm', 'n', 's', 'h', 'r'], kit.ubahVokal(['a', 'i', 'u', 'e', 'o'])) });

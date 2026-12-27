@@ -1,0 +1,23 @@
+slug: cia-cia
+nama: Cia-Cia
+sebut: Hangeul Cia-Cia
+lang: cia-Hang
+menu_anchor: kata-buton
+menu_nama: Kata Buton
+kredit: Hangeul ditampilkan dengan potongan font <a href="NAIK/fonts/NotoSansKR-CiaCia-Regular.ttf">Noto Sans KR</a> (SIL Open Font License 1.1). Ejaan mengikuti tabel huruf Cia-Cia di Wikipedia dan buku <i>Bahasa Cia-Cia 1</i> (2009).
+kicker: cia
+kicker_pelajaran: cia
+uraian: tiap blok suku katanya
+h1: Belajar <i>Hangeul Cia-Cia</i>
+lead: Bahasa Cia-Cia dari Buton, ditulis dengan huruf Korea. Dari menyusun blok <i>마</i> sampai membaca kalimat buku pelajaran sekolah di Baubau.
+judul: Belajar Hangeul Cia-Cia dari Dasar: Huruf, Blok Suku Kata, dan Latihan Gratis
+deskripsi: Belajar membaca dan menulis bahasa Cia-Cia dari Buton dengan Hangeul: vokal dan konsonan, blok suku kata, huruf tegang ㅃ ㄸ ㄲ ㅉ, huruf ㅸ untuk w, huruf akhir dan l ganda, sampai membaca kalimat buku pelajaran Bahasa Cia-Cia 1. {N} pelajaran gratis dengan contoh dan latihan interaktif.
+og_desk: Pelajaran gratis Hangeul Cia-Cia dari Buton dengan contoh dan latihan interaktif.
+kursus_desk: Pelajaran gratis membaca dan menulis bahasa Cia-Cia dengan Hangeul: vokal, konsonan, blok suku kata, huruf tegang, huruf ㅸ, huruf akhir, sampai membaca kata-kata Buton, dengan latihan interaktif.
+=== isi
+    <p>Bahasa <b>Cia-Cia</b> dituturkan sekitar 105 ribu orang di sekitar Kota Baubau, Pulau Buton, Sulawesi Tenggara. Sejak 2009 bahasa ini diajarkan di sekolah dasar dengan <b>Hangeul</b>, aksara Korea, lewat kerja sama dengan Hunminjeongeum Society dari Korea Selatan. Huruf Latin tetap dipakai sehari-hari.</p>
+    <p>Hangeul adalah <b>abjad yang disusun menjadi blok</b>. Setiap blok adalah satu suku kata: huruf awal, vokal, dan kadang huruf akhir. Jadi <i>ma</i> ditulis ㅁ + ㅏ = 마.</p>
+    <div class="catatan">
+      <p><b>Tentang ejaan.</b> Ejaan Hangeul Cia-Cia berbeda dari bahasa Korea. Misalnya <i>p, t, k</i> ditulis dengan huruf tegang ㅃ ㄸ ㄲ. Pelajaran ini mengikuti tabel huruf Cia-Cia di Wikipedia dan buku <i>Bahasa Cia-Cia 1</i>.</p>
+      <p><b>Tidak perlu tahu bahasa Korea.</b> Semua huruf dijelaskan dari bunyi bahasa Cia-Cia.</p>
+    </div>

@@ -1,0 +1,70 @@
+slug: huruf-akhir
+nama: Huruf akhir dan l ganda
+label: tolu
+nama_panjang: Huruf akhir Hangeul Cia-Cia: l ganda, sengau, ng, hamzah, dan angka
+judul: Huruf Akhir Hangeul Cia-Cia: L Ganda, Sengau, Ng, Hamzah, dan Angka 1 sampai 10
+deskripsi: Pelajaran 3 belajar Hangeul Cia-Cia: huruf akhir, l yang ditulis ganda, l di awal kata, sengau sebelum konsonan, ng, hamzah, angka dise, rua, tolu, pa'a, lima, dan latihan interaktif. Gratis.
+ajarkan: Huruf akhir dan l ganda dalam Hangeul Cia-Cia
+ringkas: Huruf di bagian bawah blok: <i>l</i> ganda, sengau, <i>ng</i>, dan hamzah, lalu angka Cia-Cia.
+h1: Huruf akhir dan l ganda
+lead: Blok Hangeul bisa punya <b>huruf akhir</b> di bagian bawahnya. Bahasa Cia-Cia hampir tidak punya suku kata tertutup, jadi huruf akhir terutama dipakai untuk <i>l</i> ganda, sengau, dan <i>ng</i>.
+=== isi
+  <section>
+    <h2>l ditulis ganda</h2>
+    <p>Huruf ㄹ dipakai untuk <i>r</i> dan <i>l</i>. Agar keduanya bisa dibedakan, <b>l di tengah kata ditulis ganda</b>: satu ㄹ menjadi huruf akhir blok sebelumnya, satu lagi menjadi huruf awal blok berikutnya.</p>
+    <table class="banding">
+      <thead><tr><th>Latin</th><th>Hangeul</th><th>Uraian</th></tr></thead>
+      <tbody>
+        <tr><td><i>rua</i></td><td class="aks">루아</td><td><i>r</i>: satu ㄹ</td></tr>
+        <tr><td><i>tolu</i></td><td class="aks">똘루</td><td><i>l</i>: 똘 + 루, ㄹ ganda</td></tr>
+        <tr><td><i>lima</i></td><td class="aks">을리마</td><td><i>l</i> di awal kata: 을 lalu ㄹ</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Sengau, ng, dan hamzah</h2>
+    <p>Huruf di bagian bawah blok disebut <b>huruf akhir</b>. Selain ㄹ, huruf akhir dipakai untuk bunyi sengau sebelum konsonan dan untuk <i>ng</i>:</p>
+    <table class="banding">
+      <thead><tr><th>Latin</th><th>Hangeul</th><th>Uraian</th></tr></thead>
+      <tbody>
+        <tr><td><i>ompulu</i></td><td class="aks">옴뿔루</td><td><i>m</i> sebelum <i>p</i> menjadi huruf akhir: 옴</td></tr>
+        <tr><td><i>molengo</i></td><td class="aks">몰렝오</td><td><i>ng</i> menjadi ㅇ akhir: 렝, lalu 오</td></tr>
+        <tr><td><i>pa'a</i></td><td class="aks">빠아</td><td>hamzah ditulis ㅇ di awal blok</td></tr>
+      </tbody>
+    </table>
+    <div class="catatan"><p><b>Di alat,</b> hamzah diketik dengan tanda petik: <i>pa'a</i>. Karena hamzah dan vokal biasa sama-sama ditulis ㅇ, Hangeul ke Latin membaca 빠아 sebagai <i>paa</i>.</p></div>
+  </section>
+
+  <section>
+    <h2>Angka Cia-Cia</h2>
+    <div class="kata-baris">
+      <span class="kata" data-w="dise"><i>dise</i><small>satu</small></span>
+      <span class="kata" data-w="rua"><i>rua</i><small>dua</small></span>
+      <span class="kata" data-w="tolu"><i>tolu</i><small>tiga</small></span>
+      <span class="kata" data-w="pa'a"><i>pa'a</i><small>empat</small></span>
+      <span class="kata" data-w="lima"><i>lima</i><small>lima</small></span>
+      <span class="kata" data-w="walu"><i>walu</i><small>delapan</small></span>
+      <span class="kata" data-w="ompulu"><i>ompulu</i><small>sepuluh</small></span>
+    </div>
+  </section>
+
+  <section id="latihan-baca">
+    <h2>Latihan</h2>
+    <div class="latihan" id="baca"><div class="latihan-kepala"><h3>1 · Baca katanya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="arti"><div class="latihan-kepala"><h3>2 · Angka berapa?</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="tulis"><div class="latihan-kepala"><h3>3 · Pilih tulisannya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+  </section>
+
+  <section>
+    <div class="coba">
+      <p><b>Coba sendiri.</b> Tulis <i>dise rua tolu</i> di alat dan lihat ㄹ ganda pada <i>tolu</i>.</p>
+      <a class="tombol" href="../../?teks=dise%20rua%20tolu#alat">Coba di alat →</a>
+    </div>
+  </section>
+=== skrip
+  const KATA = [["dise", "satu"], ["rua", "dua"], ["tolu", "tiga"], ["pa'a", "empat"], ["lima", "lima"], ["walu", "delapan"], ["ompulu", "sepuluh"], "pali", "kalo", "Wolio", "molengo", "lalo"];
+  const ubah = kit.ubahPola(/l|r|m(?=p)|ng/, ['l', 'r', 'n', 'ng'], kit.ubahVokal(['a', 'i', 'u', 'e', 'o']));
+  kit.kata(document.getElementById('baca'), KATA, { ubah });
+  kit.arti(document.getElementById('arti'), [["dise", "satu"], ["rua", "dua"], ["tolu", "tiga"], ["pa'a", "empat"], ["lima", "lima"], ["walu", "delapan"], ["ompulu", "sepuluh"]], { jumlah: 5 });
+  kit.kata(document.getElementById('tulis'), KATA, { mode: 'tulis', ubah });

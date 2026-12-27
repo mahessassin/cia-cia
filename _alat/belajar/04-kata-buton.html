@@ -1,0 +1,46 @@
+slug: kata-buton
+nama: Kata-kata Buton
+label: baubau
+nama_panjang: Kata-kata Buton: kalimat buku pelajaran, Baubau, Wolio, Kasuami
+judul: Membaca Hangeul Cia-Cia: Kalimat Buku Pelajaran, Baubau, Wolio, Kasuami
+deskripsi: Pelajaran 4 belajar Hangeul Cia-Cia: membaca kalimat buku pelajaran Bahasa Cia-Cia 1, angka, Cia, Baubau, Wolio, dan Kasuami dalam Hangeul, dengan latihan interaktif. Gratis.
+ajarkan: Membaca kata dan ungkapan dalam Hangeul Cia-Cia
+ringkas: Semua yang sudah dipelajari dipakai untuk membaca kalimat buku pelajaran dan kata-kata Buton.
+h1: Kata-kata Buton
+lead: Sekarang kamu sudah mengenal blok suku kata, huruf tegang, dan huruf akhir. Saatnya membaca kalimat buku pelajaran dan kata-kata dari Buton dalam aksaranya sendiri.
+=== isi
+  <section>
+    <h2>Kalimat dan kata dari Buton</h2>
+    <table class="banding">
+      <thead><tr><th>Latin</th><th>Aksara</th><th>Artinya</th></tr></thead>
+      <tbody>
+        <tr><td><i>Adi sering pali nononto televisi</i></td><td class="aks" data-aks="Adi sering pali nononto televisi"></td><td></td></tr>
+        <tr><td><i>Dise, rua, tolu</i></td><td class="aks" data-aks="Dise, rua, tolu"></td><td></td></tr>
+        <tr><td><i>Cia</i></td><td class="aks" data-aks="Cia"></td><td></td></tr>
+        <tr><td><i>Baubau</i></td><td class="aks" data-aks="Baubau"></td><td></td></tr>
+        <tr><td><i>Wolio</i></td><td class="aks" data-aks="Wolio"></td><td></td></tr>
+        <tr><td><i>Kasuami</i></td><td class="aks" data-aks="Kasuami"></td><td></td></tr>
+      </tbody>
+    </table>
+    <div class="catatan"><p>Kalimat pertama adalah contoh bacaan pertama dalam buku pelajaran <i>Bahasa Cia-Cia 1</i> (2009). Perhatikan <i>televisi</i>: <i>v</i> ditulis dengan ㅸ, sama seperti <i>w</i>.</p></div>
+  </section>
+
+  <section id="latihan-baca">
+    <h2>Latihan</h2>
+    <div class="latihan" id="baca"><div class="latihan-kepala"><h3>1 · Baca tulisannya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="arti"><div class="latihan-kepala"><h3>2 · Apa artinya?</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="tulis"><div class="latihan-kepala"><h3>3 · Pilih tulisannya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+  </section>
+
+  <section>
+    <div class="coba">
+      <p><b>Selesai!</b> Kamu sudah mengenal semua bagian Hangeul Cia-Cia. Sekarang tulis namamu sendiri, lalu jadikan gambar.</p>
+      <a class="tombol" href="../../#alat">Buka alat alih aksara →</a>
+    </div>
+  </section>
+=== skrip
+  const FRASA = [["Adi sering pali nononto televisi", "Adi sering sekali menonton televisi"], ["Dise, rua, tolu", "satu, dua, tiga"], ["Cia", "tidak"], ["Baubau", "kota di selatan Pulau Buton"], ["Wolio", "bahasa Kesultanan Buton"], ["Kasuami", "makanan singkong kukus khas Buton"]];
+  const ubah = kit.ubahVokal(['a', 'i', 'u', 'e', 'o']);
+  kit.kata(document.getElementById('baca'), FRASA, { ubah });
+  kit.arti(document.getElementById('arti'), FRASA, { jumlah: 5 });
+  kit.kata(document.getElementById('tulis'), FRASA, { mode: 'tulis', ubah });
