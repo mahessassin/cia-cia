@@ -359,7 +359,7 @@ for i, (q, _, h) in enumerate(FAQ):
     </details>''')
 lama_pembuat = re.search(r'    <details>\n      <summary><h3>Siapa yang membuat alih aksara Jawa ini\?</h3></summary>.*?</details>', s, re.S).group(0)
 baru_pembuat = lama_pembuat.replace('Siapa yang membuat alih aksara Jawa ini?', PEMBUAT_TANYA).replace(
-    'yang juga membuat <a href="../sunda/">alih aksara Sunda</a> dan font',
+    'yang juga membuat alat alih aksara dan font untuk aksara Nusantara lain di',
     'yang juga membuat alih aksara ' + ', '.join(f'<a href="../{k}/">{n}</a>' for k, n in AKSARA_LAIN[:-1]) + f', dan <a href="../{AKSARA_LAIN[-1][0]}/">{AKSARA_LAIN[-1][1]}</a>, serta font')
 assert baru_pembuat != lama_pembuat
 TANYA_HTML = f'''<section class="tanya" id="tanya"><div class="wrap">
@@ -453,6 +453,12 @@ SISA = r'AksaraBonda|Lombongo-|aksara\.terus\.in/bonda|E2B0-E2CF|karawo|Karawo|G
 assert not re.search(SISA, s), ('sisa Bonda', re.findall('.{40}(?:' + SISA + ').{20}', s)[:5])
 # ᄫ yang berdiri sendiri (bukan bagian blok) ditulis dengan jamo kompatibel ㅸ agar tampil utuh
 s = re.sub('\u112B(?![\u1161-\u11A7])', '\u3178', s)
+# Kalimat pembuat diseragamkan: tidak mendaftar aksara satu per satu agar tidak usang setiap ada aksara baru
+def _seragam_pembuat(s):
+    import re as _re
+    return _re.sub(r'yang juga membuat .*?\.(?=[\s"<])', lambda m: ('yang juga membuat alat alih aksara dan font untuk aksara Nusantara lain di <a href="/">aksara.terus.in</a>.' if '<' in m.group(0) else 'yang juga membuat alat alih aksara dan font untuk aksara Nusantara lain di aksara.terus.in.'), s)
+
+s = _seragam_pembuat(s)
 open(TUJUAN, 'w').write(s)
 import versi
 versi.pasang()
