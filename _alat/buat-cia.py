@@ -445,8 +445,6 @@ rep('/* Paribasan */', '/* Kepala bagian kata Buton */')
 sisa = re.findall('[ꦀ-꧟]+', s)
 assert not sisa, ('masih ada aksara Jawa', sisa[:10])
 import motif
-rep('h3 small{margin-left:auto;font:400 13px var(--sans);color:var(--soft)}',
-    'h3 small{margin-left:auto;font:400 13px var(--sans);color:var(--soft)}\nh3 .aks{flex-shrink:0}\n@media (max-width:640px){h3:has(small){flex-wrap:wrap;row-gap:4px}h3 small{flex-basis:100%;margin-left:0}}')
 s = motif.pasang(s, 'ciacia', '#1a1d23')
 rep('.lead{', '.lead a{color:var(--aksen)}\n#tik-e,#tik-e-hp{display:none!important}\n.aks,[lang="cia-Hang"]{word-break:keep-all}\n.lead{')
 SISA = r'AksaraBonda|Lombongo-|aksara\.terus\.in/bonda|E2B0-E2CF|karawo|Karawo|Gorontalo|Suwawa|swu'
